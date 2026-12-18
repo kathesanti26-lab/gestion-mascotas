@@ -20,4 +20,7 @@ Para ejecutarlo:
 python programacion_poo/main.py
 
 ## Autor
-katherine 
+katherine Fernanda Santi Cuji
+## Reflexión sobre las diferencias
+
+En la programación tradicional el programa se organiza con funciones y variables sueltas, lo que funciona bien para programas pequeños, pero si el programa crece se vuelve desordenado y difícil de mantener. En cambio, en la POO todo se agrupa en la clase Mascota, donde cada mascota es un objeto con sus propios datos y sus propios métodos. Esto hace que el código sea más ordenado, más fácil de reutilizar y más fácil de entender, porque si quiero crear otra mascota solo creo otro objeto sin volver a escribir todo el código. Por eso, la POO es mejor cuando el programa va a crecer o cuando se trabaja con muchos objetos parecidos.
